@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+	<channel>
+		<title>Sécurité Satellitaire on Cybersec Articles</title>
+		<link>http://localhost:1313/tags/s%C3%A9curit%C3%A9-satellitaire/</link>
+		<description>Recent content in Sécurité Satellitaire on Cybersec Articles</description>
+		<generator>Hugo</generator>
+		<language>en-us</language>
+		
+		
+		
+		
+			<lastBuildDate>Sat, 05 Dec 2026 09:34:36 -0400</lastBuildDate>
+		
+			<atom:link href="http://localhost:1313/tags/s%C3%A9curit%C3%A9-satellitaire/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Opération ICARE (CTF 1/2)</title>
+				<link>http://localhost:1313/blog/op%C3%A9ration_icare/</link>
+				<pubDate>Sat, 05 Dec 2026 09:34:36 -0400</pubDate>
+				<guid>http://localhost:1313/blog/op%C3%A9ration_icare/</guid>
+				<description>&lt;p&gt;Cet article se base sur la résolution du challenge organisé par l&amp;rsquo;armée de l&amp;rsquo;air et de l&amp;rsquo;espace. Ce challenge est composé de deux challenges (missions) distincts  composés chacun de 6 étapes. Ce CTF est accessible publiquement via l&amp;rsquo;adresse : &lt;a&#xA;  href=&#34;https://armee-air-espace.challenges.root-me.pro/&#34;&#xA;  target=&#34;_blank&#34; rel=&#34;noopener&#34;&#xA;  class=&#34;md-link&#34;&#xA;&gt;&#xA;  https://armee-air-espace.challenges.root-me.pro/&#xA;&lt;/a&gt;&#xA;.&#xA;Cet article se focalise sur la résolution complète de la première mission : &lt;strong&gt;Opération ICARE&lt;/strong&gt;.&lt;/p&gt;&#xA;&lt;p&gt;WriteUp by LAGNAOUI Youness&lt;/p&gt;&#xA;&lt;h2 id=&#34;briefing-de-mission&#34;&gt;&#xA;  &lt;a href=&#34;#briefing-de-mission&#34; class=&#34;md-heading-anchor&#34;&gt;&#xA;    Briefing de Mission&#xA;  &lt;/a&gt;&#xA;&lt;/h2&gt;&#xA;&lt;p&gt;&lt;figure class=&#34;md-image&#34;&gt;&#xA;  &lt;a href=&#34;http://localhost:1313/images/ICARE/0.png?width=200px&#34; class=&#34;glightbox&#34;&gt;&#xA;    &lt;img&#xA;      src=&#34;http://localhost:1313/images/ICARE/0.png?width=200px&#34;&#xA;      alt=&#34;Resize&#34;&#xA;      loading=&#34;lazy&#34;&#xA;    /&gt;&#xA;  &lt;/a&gt;&#xA;  &#xA;&lt;/figure&gt;&#xA;&lt;/p&gt;&#xA;&lt;p&gt;A partir de ce brief on peut déduire ces informations contextuelles qui nous serviront au cours du challenge :&lt;/p&gt;</description>
+			</item>
+	</channel>
+</rss>
