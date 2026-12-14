@@ -1,6 +1,6 @@
 +++
 title = 'Opération AEGIS (CTF 2/2)'
-date = 2026-12-14T09:34:36-04:00
+date = 2026-12-10T09:34:36-04:00
 description = "Cet article se base sur la seconde mission d'un challenge de cyber sécurité développé par l'armée de l'air et de l'espace et le commandement de la cyber défense (COMCYBER)"
 tags = ["Armée de l'air et de l'espace", "COMCYBER", "Sécurité des drones"]
 categories = ["CTF Writeup"]
